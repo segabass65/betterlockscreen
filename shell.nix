@@ -2,5 +2,6 @@
   nativeBuildInputs = with pkgs; [
     catppuccin-catwalk
     gnumake
+    nixd
   ];
 }
