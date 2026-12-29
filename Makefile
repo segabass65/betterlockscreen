@@ -1,4 +1,4 @@
-ASSETS_DIR = assets
+ASSETS_DIR ?= assets
 
 
 preview:
