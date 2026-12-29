@@ -5,23 +5,23 @@ whiskers:
     - flavor
   filename: "themes/{{ flavor.identifier }}.conf"
 ---
-bgcolor={{ mantle.hex }} # mantle
-loginbox={{ mantle.hex }} # mantle
+bgcolor={{ mantle.hex }}    # mantle
+loginbox={{ mantle.hex }}    # mantle
 
-timecolor={{ text.hex }} # text
-greetercolor={{ text.hex }} # text
-layoutcolor={{ text.hex }} # text
+timecolor={{ text.hex }}    # text
+greetercolor={{ text.hex }}    # text
+layoutcolor={{ text.hex }}    # text
 
-bshlcolor={{ red.hex }} # red
+bshlcolor={{ red.hex }}    # red
 
-ringcolor={{ surface0.hex }} # surface0
-insidecolor={{ base.hex }} # base
-keyhlcolor={{ mauve.hex }} # mauve
+ringcolor={{ surface0.hex }}    # surface0
+insidecolor={{ base.hex }}    # base
+keyhlcolor={{ mauve.hex }}    # mauve
 
-ringvercolor={{ peach.hex }} # peach
-insidevercolor={{ base.hex }} # base
-verifcolor={{ peach.hex }} # peach
+ringvercolor={{ peach.hex }}    # peach
+insidevercolor={{ base.hex }}    # base
+verifcolor={{ peach.hex }}    # peach
 
-ringwrongcolor={{ red.hex }} # red
-insidewrongcolor={{ base.hex }} # base
-wrongcolor={{ red.hex }} # red
+ringwrongcolor={{ red.hex }}    # red
+insidewrongcolor={{ base.hex }}    # base
+wrongcolor={{ red.hex }}    # red
